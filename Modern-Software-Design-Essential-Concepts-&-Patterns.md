@@ -39,7 +39,7 @@
   - Command Pattern
   - Proxy Pattern
   - Façade Pattern
-  - Template Method
+  - Template Method Pattern
   - Decorator Pattern
   - State Pattern
   - Chain of Responsibility Pattern
